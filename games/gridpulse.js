@@ -19,7 +19,7 @@ const COLS=Math.ceil(W/GRID_SIZE)+2;
 const ROWS=Math.ceil(H/GRID_SIZE)+2;
 
 document.addEventListener('mousemove',e=>{
-  mx=e.clientX;
+  mx=e.clientX ;
   my=e.clientY;
 });
 
